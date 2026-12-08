@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="bg_black">#FF0A0A0A</color>
+    <color name="surface_dark">#FF181818</color>
+    <color name="red_primary">#FFE53935</color>
+    <color name="red_dark">#FFB71C1C</color>
+    <color name="red_accent">#FFFF5252</color>
+    <color name="red_pressed">#FF8E0000</color>
+    <color name="text_white">#FFFFFFFF</color>
+    <color name="text_secondary">#FFCCCCCC</color>
+    <color name="input_bg">#FF222222</color>
+    <color name="input_stroke">#FFE53935</color>
+</resources>
